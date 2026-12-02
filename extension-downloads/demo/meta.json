@@ -1,11 +1,11 @@
 {
-  "fetched_at": "2026-12-01T04:40:58Z",
+  "fetched_at": "2026-12-02T04:40:19Z",
   "sources": {
     "page": "https://duckdb.org/community_extensions/download_metrics",
     "last_week": "https://community-extensions.duckdb.org/downloads-last-week.json",
     "weekly": "https://community-extensions.duckdb.org/download-stats-weekly/{YEAR}/{WEEK}.json",
     "extensions": "https://github.com/duckdb/community-extensions/tree/main/extensions (each <name>/description.yml)",
-    "extensions_commit": "5124a14de162196fa2e22312203575f92819609d",
+    "extensions_commit": "3e0089e47416d36ba4d726081ab05cc0316c634f",
     "builds": "https://community-extensions.duckdb.org/<version>/linux_amd64/<extension>.duckdb_extension.gz (HEAD: 200 = built)",
     "core": "https://extensions.duckdb.org/download-stats-weekly/{YEAR}/{WEEK}.json (DuckDB's core extensions, same format)",
     "releases": "the history of each extensions/<name>/description.yml on main of duckdb/community-extensions (a new repo.ref = a release)",
@@ -16,7 +16,7 @@
   "last_week": "2026-W49",
   "weeks": 92,
   "extensions": 466,
-  "rows": 15197,
+  "rows": 15201,
   "missing_weeks": [
     "2024-W43",
     "2025-W22",
@@ -52,7 +52,7 @@
     },
     {
       "week": "2026-W49",
-      "last_update": "2026-12-01T04:00:27Z"
+      "last_update": "2026-12-02T04:00:26Z"
     }
   ],
   "dropped_files": [
@@ -76,13 +76,13 @@
     },
     {
       "path": "downloads-last-week.json",
-      "last_update": "2026-12-01T04:00:27Z",
+      "last_update": "2026-12-02T04:00:26Z",
       "iso_week": "2026-W49",
       "reason": "same capture as download-stats-weekly/2026/49.json"
     }
   ],
-  "extensions_in_repo": 454,
-  "contributors": 229,
+  "extensions_in_repo": 456,
+  "contributors": 231,
   "unlisted_extensions": [
     "apple_health",
     "avro",
@@ -99,11 +99,11 @@
     "vortex"
   ],
   "releases": {
-    "extensions": 468,
-    "releases": 2524,
+    "extensions": 470,
+    "releases": 2542,
     "bulk": 75,
     "first": "2024-06-05",
-    "last": "2026-11-29"
+    "last": "2026-12-01"
   },
   "core": {
     "weeks": 54,
@@ -113,14 +113,14 @@
   },
   "builds": {
     "latest": "v2.0.1",
-    "built_latest": 312,
+    "built_latest": 315,
     "previous": "v1.5.6",
     "built_previous": 288,
-    "checked": 454
+    "checked": 456
   },
   "github": {
-    "repos": 450,
-    "repos_found": 449,
+    "repos": 452,
+    "repos_found": 451,
     "repos_not_found": [
       "Querio-App/duckdb-jev"
     ],
@@ -190,7 +190,7 @@
         "now": "lunateque/quackiso"
       }
     ],
-    "stars": 11284,
+    "stars": 11292,
     "stars_history_from": "2026-10-30"
   }
 }
