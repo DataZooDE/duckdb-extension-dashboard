@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-02T04:40:19Z",
+  "fetched_at": "2026-12-03T04:40:57Z",
   "sources": {
     "page": "https://duckdb.org/community_extensions/download_metrics",
     "last_week": "https://community-extensions.duckdb.org/downloads-last-week.json",
@@ -16,7 +16,7 @@
   "last_week": "2026-W49",
   "weeks": 92,
   "extensions": 466,
-  "rows": 15201,
+  "rows": 15200,
   "missing_weeks": [
     "2024-W43",
     "2025-W22",
@@ -52,7 +52,7 @@
     },
     {
       "week": "2026-W49",
-      "last_update": "2026-12-02T04:00:26Z"
+      "last_update": "2026-12-03T04:00:24Z"
     }
   ],
   "dropped_files": [
@@ -76,7 +76,7 @@
     },
     {
       "path": "downloads-last-week.json",
-      "last_update": "2026-12-02T04:00:26Z",
+      "last_update": "2026-12-03T04:00:24Z",
       "iso_week": "2026-W49",
       "reason": "same capture as download-stats-weekly/2026/49.json"
     }
@@ -190,7 +190,7 @@
         "now": "lunateque/quackiso"
       }
     ],
-    "stars": 11292,
+    "stars": 11306,
     "stars_history_from": "2026-10-30"
   }
 }
