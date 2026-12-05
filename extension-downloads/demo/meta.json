@@ -1,11 +1,11 @@
 {
-  "fetched_at": "2026-12-04T04:32:32Z",
+  "fetched_at": "2026-12-05T04:31:54Z",
   "sources": {
     "page": "https://duckdb.org/community_extensions/download_metrics",
     "last_week": "https://community-extensions.duckdb.org/downloads-last-week.json",
     "weekly": "https://community-extensions.duckdb.org/download-stats-weekly/{YEAR}/{WEEK}.json",
     "extensions": "https://github.com/duckdb/community-extensions/tree/main/extensions (each <name>/description.yml)",
-    "extensions_commit": "f161884bb7ec8e651137b127683f2b4f92bea215",
+    "extensions_commit": "0d2d342ff620902f4a0fb8dabd9e9603568ae9b0",
     "builds": "https://community-extensions.duckdb.org/<version>/linux_amd64/<extension>.duckdb_extension.gz (HEAD: 200 = built)",
     "core": "https://extensions.duckdb.org/download-stats-weekly/{YEAR}/{WEEK}.json (DuckDB's core extensions, same format)",
     "releases": "the history of each extensions/<name>/description.yml on main of duckdb/community-extensions (a new repo.ref = a release)",
@@ -52,7 +52,7 @@
     },
     {
       "week": "2026-W49",
-      "last_update": "2026-12-04T04:00:24Z"
+      "last_update": "2026-12-05T04:00:27Z"
     }
   ],
   "dropped_files": [
@@ -76,7 +76,7 @@
     },
     {
       "path": "downloads-last-week.json",
-      "last_update": "2026-12-04T04:00:24Z",
+      "last_update": "2026-12-05T04:00:27Z",
       "iso_week": "2026-W49",
       "reason": "same capture as download-stats-weekly/2026/49.json"
     }
@@ -100,10 +100,10 @@
   ],
   "releases": {
     "extensions": 473,
-    "releases": 2560,
+    "releases": 2563,
     "bulk": 75,
     "first": "2024-06-05",
-    "last": "2026-12-03"
+    "last": "2026-12-04"
   },
   "core": {
     "weeks": 54,
@@ -113,7 +113,7 @@
   },
   "builds": {
     "latest": "v2.0.1",
-    "built_latest": 323,
+    "built_latest": 324,
     "previous": "v1.5.6",
     "built_previous": 288,
     "checked": 459
@@ -190,7 +190,7 @@
         "now": "lunateque/quackiso"
       }
     ],
-    "stars": 11429,
+    "stars": 11456,
     "stars_history_from": "2026-10-30"
   }
 }
