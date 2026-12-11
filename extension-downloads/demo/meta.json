@@ -1,11 +1,11 @@
 {
-  "fetched_at": "2026-12-10T04:39:08Z",
+  "fetched_at": "2026-12-11T04:37:43Z",
   "sources": {
     "page": "https://duckdb.org/community_extensions/download_metrics",
     "last_week": "https://community-extensions.duckdb.org/downloads-last-week.json",
     "weekly": "https://community-extensions.duckdb.org/download-stats-weekly/{YEAR}/{WEEK}.json",
     "extensions": "https://github.com/duckdb/community-extensions/tree/main/extensions (each <name>/description.yml)",
-    "extensions_commit": "1f3eaece6bddc1caf09ba6055751e01268ff92e2",
+    "extensions_commit": "3ed1edaf386fcad1cfb437f509eecbc307bf5fd6",
     "builds": "https://community-extensions.duckdb.org/<version>/linux_amd64/<extension>.duckdb_extension.gz (HEAD: 200 = built)",
     "core": "https://extensions.duckdb.org/download-stats-weekly/{YEAR}/{WEEK}.json (DuckDB's core extensions, same format)",
     "releases": "the history of each extensions/<name>/description.yml on main of duckdb/community-extensions (a new repo.ref = a release)",
@@ -16,7 +16,7 @@
   "last_week": "2026-W50",
   "weeks": 93,
   "extensions": 481,
-  "rows": 15671,
+  "rows": 15649,
   "missing_weeks": [
     "2024-W43",
     "2025-W22",
@@ -52,7 +52,7 @@
     },
     {
       "week": "2026-W50",
-      "last_update": "2026-12-10T04:00:25Z"
+      "last_update": "2026-12-11T04:00:30Z"
     }
   ],
   "dropped_files": [
@@ -76,7 +76,7 @@
     },
     {
       "path": "downloads-last-week.json",
-      "last_update": "2026-12-10T04:00:25Z",
+      "last_update": "2026-12-11T04:00:30Z",
       "iso_week": "2026-W50",
       "reason": "same capture as download-stats-weekly/2026/50.json"
     }
@@ -190,7 +190,7 @@
         "now": "lunateque/quackiso"
       }
     ],
-    "stars": 11554,
+    "stars": 11566,
     "stars_history_from": "2026-10-30"
   }
 }
