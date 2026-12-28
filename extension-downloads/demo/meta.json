@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-27T04:32:06Z",
+  "fetched_at": "2026-12-28T04:35:57Z",
   "sources": {
     "page": "https://duckdb.org/community_extensions/download_metrics",
     "last_week": "https://community-extensions.duckdb.org/downloads-last-week.json",
@@ -13,10 +13,10 @@
   },
   "what": "Cloudflare's estimate of INSTALL downloads per community extension, all platforms and versions together, per week.",
   "first_week": "2024-W40",
-  "last_week": "2026-W52",
-  "weeks": 95,
+  "last_week": "2026-W53",
+  "weeks": 96,
   "extensions": 508,
-  "rows": 16626,
+  "rows": 17109,
   "missing_weeks": [
     "2024-W43",
     "2025-W22",
@@ -49,6 +49,10 @@
     {
       "week": "2025-W40",
       "last_update": "2025-10-02T04:00:40Z"
+    },
+    {
+      "week": "2026-W53",
+      "last_update": "2026-12-28T04:00:27Z"
     }
   ],
   "dropped_files": [
@@ -72,9 +76,9 @@
     },
     {
       "path": "downloads-last-week.json",
-      "last_update": "2026-12-27T04:00:27Z",
-      "iso_week": "2026-W52",
-      "reason": "same capture as download-stats-weekly/2026/52.json"
+      "last_update": "2026-12-28T04:00:27Z",
+      "iso_week": "2026-W53",
+      "reason": "same capture as download-stats-weekly/2026/53.json"
     }
   ],
   "extensions_in_repo": 496,
@@ -103,9 +107,9 @@
     "last": "2026-12-23"
   },
   "core": {
-    "weeks": 57,
+    "weeks": 58,
     "first_week": "2025-W39",
-    "last_week": "2026-W52",
+    "last_week": "2026-W53",
     "extensions": 46
   },
   "builds": {
@@ -189,7 +193,7 @@
         "now": "lunateque/quackiso"
       }
     ],
-    "stars": 11769,
+    "stars": 11780,
     "stars_history_from": "2026-10-30"
   }
 }
