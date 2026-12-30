@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-29T04:42:23Z",
+  "fetched_at": "2026-12-30T04:32:54Z",
   "sources": {
     "page": "https://duckdb.org/community_extensions/download_metrics",
     "last_week": "https://community-extensions.duckdb.org/downloads-last-week.json",
@@ -52,7 +52,7 @@
     },
     {
       "week": "2026-W53",
-      "last_update": "2026-12-29T04:00:29Z"
+      "last_update": "2026-12-30T04:00:26Z"
     }
   ],
   "dropped_files": [
@@ -76,7 +76,7 @@
     },
     {
       "path": "downloads-last-week.json",
-      "last_update": "2026-12-29T04:00:29Z",
+      "last_update": "2026-12-30T04:00:26Z",
       "iso_week": "2026-W53",
       "reason": "same capture as download-stats-weekly/2026/53.json"
     }
@@ -149,6 +149,10 @@
         "now": "ekkuleivonen/ducklake-cdc-extension"
       },
       {
+        "repo": "mgbilby/yorc-duckdb",
+        "now": "mgbilby/duckdb-yorc"
+      },
+      {
         "repo": "paleolimbot/duckdb-nanoarrow",
         "now": "duckdb/duckdb-nanoarrow"
       },
@@ -193,7 +197,7 @@
         "now": "lunateque/quackiso"
       }
     ],
-    "stars": 11804,
+    "stars": 11820,
     "stars_history_from": "2026-10-30"
   }
 }
