@@ -1,11 +1,11 @@
 {
-  "fetched_at": "2026-12-30T04:32:54Z",
+  "fetched_at": "2026-12-31T04:32:21Z",
   "sources": {
     "page": "https://duckdb.org/community_extensions/download_metrics",
     "last_week": "https://community-extensions.duckdb.org/downloads-last-week.json",
     "weekly": "https://community-extensions.duckdb.org/download-stats-weekly/{YEAR}/{WEEK}.json",
     "extensions": "https://github.com/duckdb/community-extensions/tree/main/extensions (each <name>/description.yml)",
-    "extensions_commit": "e13b63f7cbed4c94a529774f9e34a8c1293a1418",
+    "extensions_commit": "8e0614c205897f4bd1322fd98df87ea3337d3385",
     "builds": "https://community-extensions.duckdb.org/<version>/linux_amd64/<extension>.duckdb_extension.gz (HEAD: 200 = built)",
     "core": "https://extensions.duckdb.org/download-stats-weekly/{YEAR}/{WEEK}.json (DuckDB's core extensions, same format)",
     "releases": "the history of each extensions/<name>/description.yml on main of duckdb/community-extensions (a new repo.ref = a release)",
@@ -15,8 +15,8 @@
   "first_week": "2024-W40",
   "last_week": "2026-W53",
   "weeks": 96,
-  "extensions": 516,
-  "rows": 17118,
+  "extensions": 519,
+  "rows": 17121,
   "missing_weeks": [
     "2024-W43",
     "2025-W22",
@@ -52,7 +52,7 @@
     },
     {
       "week": "2026-W53",
-      "last_update": "2026-12-30T04:00:26Z"
+      "last_update": "2026-12-31T04:00:33Z"
     }
   ],
   "dropped_files": [
@@ -76,12 +76,12 @@
     },
     {
       "path": "downloads-last-week.json",
-      "last_update": "2026-12-30T04:00:26Z",
+      "last_update": "2026-12-31T04:00:33Z",
       "iso_week": "2026-W53",
       "reason": "same capture as download-stats-weekly/2026/53.json"
     }
   ],
-  "extensions_in_repo": 504,
+  "extensions_in_repo": 507,
   "contributors": 257,
   "unlisted_extensions": [
     "apple_health",
@@ -100,11 +100,11 @@
     "vortex"
   ],
   "releases": {
-    "extensions": 519,
-    "releases": 2746,
+    "extensions": 522,
+    "releases": 2767,
     "bulk": 75,
     "first": "2024-06-05",
-    "last": "2026-12-28"
+    "last": "2026-12-30"
   },
   "core": {
     "weeks": 58,
@@ -114,14 +114,14 @@
   },
   "builds": {
     "latest": "v2.0.1",
-    "built_latest": 390,
+    "built_latest": 395,
     "previous": "v1.5.6",
     "built_previous": 302,
-    "checked": 504
+    "checked": 507
   },
   "github": {
-    "repos": 499,
-    "repos_found": 496,
+    "repos": 502,
+    "repos_found": 499,
     "repos_not_found": [
       "Mattbusel/duckdb-llm-prices",
       "Querio-App/duckdb-jev",
@@ -147,10 +147,6 @@
       {
         "repo": "elei-io/ducklake-cdc-extension",
         "now": "ekkuleivonen/ducklake-cdc-extension"
-      },
-      {
-        "repo": "mgbilby/yorc-duckdb",
-        "now": "mgbilby/duckdb-yorc"
       },
       {
         "repo": "paleolimbot/duckdb-nanoarrow",
@@ -197,7 +193,7 @@
         "now": "lunateque/quackiso"
       }
     ],
-    "stars": 11820,
+    "stars": 11825,
     "stars_history_from": "2026-10-30"
   }
 }
