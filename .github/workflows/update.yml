@@ -43,7 +43,7 @@ jobs:
     steps:
       # main: the data snapshot (and, on a schedule or a manual run, the
       # fetch pipeline); fetch-depth 0 for the release tags.
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           ref: main
           fetch-depth: 0
@@ -124,7 +124,7 @@ jobs:
         run: PATH="$HOME/bin/release:$PATH" scripts/build-site.sh
 
       - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: ${{ runner.temp }}/release/site
       - id: deploy
